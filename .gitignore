@@ -1,3 +1,18 @@
-.build/
-.swiftpm/
+# SwiftPM and Xcode
+/.build/
+/.swiftpm/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
 .DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Temporary checkout used by release qualification
+/.kivo-workspace/
